@@ -24,10 +24,10 @@ Số thứ tự (`STT`) trong bảng này phải khớp với tên tệp cá nh�
 Mỗi thành viên đồng thời tạo một báo cáo riêng trong `report/team/` theo dạng:
 
 ```text
-report/team/<MSSV>_<HoTen>.md
+report/team/2A202603088_NgoDucTrinh.md
 ```
 
-Ví dụ: `report/team/20241234_NguyenVanAn.md`.
+Ví dụ: `report/team/2A202603088_NgoDucTrinh.md`.
 
 ### Ngọ Đức Trinh - 2A202603088
 
