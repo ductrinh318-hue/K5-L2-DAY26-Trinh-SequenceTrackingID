@@ -8,4 +8,4 @@
 | Phase 1 | Gia (4) → Trinh (1) | 0–4 | Cyclist (x≈29.6→26.6, y≈4.1) | Co chiều dài còn `L=0.95 m` cả 5 frame (chuẩn ~1.8 m); frame 4 lặp nguyên tọa độ frame 1 (`x=28.47`) | Chưa |
 | Phase 1 | Gia (4) → Trinh (1) | 0–4 | 2 Pedestrian vỉa hè trái (x≈20.8–21.9, y≈8.0–8.6) | Chiều cao thấp/hơi nổi (`H≈1.31–1.48 m`, `z≈-0.33..-0.50` so với mặt đường ~`-1.0 m`) | Chưa |
 | Phase 1 | Gia (4) → Trinh (1) | 0–4 | Các vật bị che khuất một phần | Toàn bộ khối đang để mặc định `occlusion=0`, `truncated=không`, `uncertain=không`; cần rà lại `occlusion=1/2` | Chưa |
-
+| Phase 1 | Trinh (1) → Bách (2) | 4–9 | Pedestrian (nhiều người, ví dụ x≈13.6–15.0, y≈-5.0..-7.5 và x≈33–34.5, y≈-3.8/-5.2) | Kích thước của cùng một người đổi thất thường giữa các frame liền kề (`L` dao động 0.37–1.06 m, `W` 0.43–0.71 m; 31 chỗ lệch >15%). Car, Van, Cyclist ổn định, không thấy nhảy tâm, hướng hoặc kích thước vượt 15% | Chưa |
