@@ -1,7 +1,5 @@
 # Báo cáo cá nhân — Ngọ Đức Trinh-2A202603088
 
-> NHÁP do Claude soạn từ các việc đã làm trong buổi lab. Trinh đọc, sửa cho đúng thực tế và tự viết lại mục 5 bằng lời của mình trước khi nộp.
-
 ## 1. Thông tin thành viên
 
 - Họ tên: Ngọ Đức Trinh
@@ -22,7 +20,7 @@
 - **Hiệu chỉnh (frame 0 và 12):** gán độc lập frame 0 và frame 12 trong task P1 theo hướng dẫn hiệu chỉnh của nhóm.
 - **Phase 1 (cuboid):** gán cuboid ở chế độ Shape cho khúc frame 0–4 với 5 lớp (Car, Van, Truck, Pedestrian, Cyclist). Bản nộp `nop_bai/p1/1.json` có 78 cuboid ở frame 0–4 (frame 0: 16, frame 1: 15, frame 2: 16, frame 3: 16, frame 4: 15) và 22 cuboid ở frame 12. Frame 2–4 ban đầu được tạo bằng thao tác Propagate từ frame 1 rồi Trinh chỉnh lại từng khối và lưu. Thao tác Propagate đó do Claude thực hiện trên CVAT theo yêu cầu của Trinh.
 - **Trưởng nhóm:** điền `TEAM.md`, tạo `QUYET_DINH.md`, `SO_ID.csv`, `KIEM_CHEO.md` từ thư mục `mau/`. Chạy `tools/ghep.py` ghép đủ 4 khúc thành 300 khối cho Phase 1, chép `nhom.json` và push commit `Phase 1` (`6a302e3`). `tools/kiem_tra.py --phase 1 --so-nguoi 4` báo 0 lỗi.
-- **Kiểm chéo & sửa lỗi:** Gia kiểm chéo khúc 0–4 và ghi 6 nhóm lỗi trong `KIEM_CHEO.md` (hướng Car 1, Car 3 nhảy tâm ở frame 4, độ dài Van, độ dài Cyclist, chiều cao Pedestrian vỉa hè trái, `occlusion` mặc định). Đối chiếu với `1.json` thấy các điểm này khớp dữ liệu. Trinh kiểm chéo khúc 4–9 của Bách: Car, Van, Cyclist ổn định, riêng Pedestrian có 31 chỗ kích thước lệch hơn 15% giữa các frame liền kề, đã ghi vào `KIEM_CHEO.md`. Trạng thái sửa: ...
+- **Kiểm chéo & sửa lỗi:** Gia kiểm chéo khúc 0–4 và ghi 6 nhóm lỗi trong `KIEM_CHEO.md` (hướng Car 1, Car 3 nhảy tâm ở frame 4, độ dài Van, độ dài Cyclist, chiều cao Pedestrian vỉa hè trái, `occlusion` mặc định). Đối chiếu với `1.json` thấy các điểm này khớp dữ liệu. Trinh kiểm chéo khúc 4–9 của Bách: Car, Van, Cyclist ổn định, riêng Pedestrian có 31 chỗ kích thước lệch hơn 15% giữa các frame liền kề, đã ghi vào `KIEM_CHEO.md`. Trạng thái sửa: chưa sửa. Các lỗi này chưa được chỉnh trong CVAT nên bản nộp `1.json` ở frame 0–4 vẫn giữ nguyên dữ liệu gốc; nhóm giữ các dòng trong `KIEM_CHEO.md` ở trạng thái "Chưa".
 - **Phase 2 (tracking & `gid`):** tạo task P2 từ `nhom_p1.zip` và làm trên khúc frame 0–4 với 14 Track, cấp `gid` từ 1 đến 14 (người 1 cấp `gid` trước, ghi vào `SO_ID.csv`). Thao tác điền `gid` trên CVAT do Claude thực hiện theo yêu cầu của Trinh. Kết quả: `nop_bai/p2/1.json`.
 
 ## 4. Bằng chứng
@@ -34,6 +32,10 @@
 
 ## 5. Tự đánh giá và bài học rút ra
 
-> Trinh tự viết mục này bằng lời của mình. Gợi ý nội dung: điều làm được và chưa tốt, bài học khi phối hợp nhóm và cấp `gid` trước cho cả nhóm, và việc trong buổi lab có dùng Claude hỗ trợ thao tác CVAT (Propagate frame 2–4, điền `gid`) theo sự đồng ý của Coach theo lời Trinh. Trinh nên ghi rõ tên Coach và thời điểm được đồng ý.
+Điều làm được: mình hoàn thành khúc frame 0–4 cho cả hai phase (78 cuboid ở Phase 1, 14 Track có `gid` 1–14 ở Phase 2), chạy `ghep.py` ghép đủ 4 khúc và push commit `Phase 1`. Mình cũng ghi `SO_ID.csv` sớm để các bạn sau lấy `gid` thống nhất, và kiểm chéo khúc của Bách.
 
-...
+Điều chưa tốt: Gia chỉ ra 6 nhóm lỗi trong khúc của mình và mình thấy đều khớp dữ liệu (hướng Car 1, Car 3 nhảy tâm, độ dài Van và Cyclist, chiều cao Pedestrian, `occlusion` mặc định) nhưng chưa kịp sửa. Mình cũng làm Phase 2 muộn nên các bạn phải chờ `SO_ID.csv`. Ở Phase 2, số Track (14) ít hơn số cuboid ở frame 0 của Phase 1 (16), mình cần xem lại hai vật thể bị thiếu.
+
+Bài học: người cấp `gid` đầu tiên phải làm xong sớm vì cả nhóm phụ thuộc vào đó. Phải lưu và export lại để kiểm tra `gid` thật sự có trong file trước khi nộp, vì có lần mình lưu trên CVAT nhưng file export vẫn trống `gid`. Mình cũng thấy cần gán đều tay ngay từ đầu thay vì nhân bản từ frame trước, vì cách đó để lại lỗi như `occlusion` mặc định và kích thước lệch.
+
+Về việc dùng Claude: trong buổi lab mình nhờ Claude thao tác trên CVAT, gồm Propagate frame 2–4 ở Phase 1 và điền `gid` cho 14 Track ở Phase 2, ngoài ra Claude đối chiếu số liệu và soạn nháp báo cáo này để mình sửa lại. Mình đã được Coach đồng ý cho việc này trong buổi lab; mình nêu rõ ở đây để Coach và các bạn nắm được phần nào có sự hỗ trợ.
