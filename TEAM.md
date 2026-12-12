@@ -25,6 +25,7 @@ Mỗi thành viên đồng thời tạo một báo cáo riêng trong `report/tea
 
 ```text
 report/team/2A202603088_NgoDucTrinh.md
+report/team/2A202603153_NguyenManhDuc.md
 ```
 
 Ví dụ: `report/team/2A202603088_NgoDucTrinh.md`.
@@ -34,6 +35,12 @@ Ví dụ: `report/team/2A202603088_NgoDucTrinh.md`.
 - **STT & khúc phụ trách:** STT 1, khúc frame 0–4.
 - **Vai trò & phần việc cụ thể:** Trưởng nhóm. Giữ `TEAM.md` và quản lý repo, chạy `tools/ghep.py` cho Phase 1 và Phase 2, push commit `Phase 1`, nộp form Phase 1; kiểm chéo khúc của Bách (frame 4–9).
 - **Bằng chứng:** `nop_bai/p1/goc/1.json`, `nop_bai/p2/goc/1.json`, các dòng đã ghi trong `QUYET_DINH.md` / `KIEM_CHEO.md` / `SO_ID.csv`.
+
+### Nguyễn Mạnh Đức - 2A202603153
+
+- **STT & khúc phụ trách:** STT 3, khúc frame 9–15 (gối frame 9 với Bách, frame 15 với Gia).
+- **Vai trò & phần việc cụ thể:** Giữ sổ ID. Giữ `SO_ID.csv` (`gid`, lớp, mô tả, frame đầu/cuối, người cấp), nhận `gid` tại frame gối 9 và chuyển sang Gia tại frame 15, đối chiếu sổ với `gid` trong `nop_bai/p2/nhom.json`; gán cuboid Phase 1 và Track Phase 2 cho khúc 9–15; kiểm chéo khúc của Gia (frame 15–24).
+- **Bằng chứng:** `nop_bai/p1/goc/3.json`, `nop_bai/p2/goc/3.json`, `report/team/2A202603153_NguyenManhDuc.md`, các dòng đã ghi trong `KIEM_CHEO.md` / `SO_ID.csv`.
 
 ### Đặng Hoàng Gia - 2A202603065
 
