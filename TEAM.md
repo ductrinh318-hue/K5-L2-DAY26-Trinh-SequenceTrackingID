@@ -12,7 +12,7 @@ Số thứ tự (`STT`) trong bảng này phải khớp với tên tệp cá nh�
 
 | STT | Họ tên | MSSV | Email | Khúc (frame) | Vai trò |
 | --: | ------ | ---- | ----- | ------------ | ------- |
-|   1 | Ngọ Đức Trinh | 2A202603088 | ... | 0–4          | Trưởng nhóm |
+|   1 | Ngọ Đức Trinh | 2A202603088 | ductrinh318@gmail.com | 0–4          | Trưởng nhóm |
 |   2 | Giang Nguyễn Xuân Bách | 2A202603105 | gnxuanbach@gmail.com | 4–9          | Giữ guideline |
 |   3 | Nguyễn Mạnh Đức | 2A202603153 | nguyenmanhduc17111@gmail.com | 9–15         | Giữ sổ ID |
 |   4 | Đặng Hoàng Gia | 2A202603065 | danggia2412@gmail.com | 15–24        | QC (kiêm viết báo cáo & kiểm hướng/kích thước) |
@@ -29,8 +29,8 @@ report/team/<MSSV>_<HoTen>.md
 
 Ví dụ: `report/team/20241234_NguyenVanAn.md`.
 
-### <HoVaTen>-<MSSV>
+### Ngọ Đức Trinh - 2A202603088
 
-- **STT & khúc phụ trách:** ...
-- **Vai trò & phần việc cụ thể:** ...
-- **Bằng chứng:** `nop_bai/p1/goc/<số>.json`, `nop_bai/p2/goc/<số>.json`, các dòng đã ghi trong `QUYET_DINH.md` / `KIEM_CHEO.md` / `SO_ID.csv`.
+- **STT & khúc phụ trách:** STT 1, khúc frame 0–4.
+- **Vai trò & phần việc cụ thể:** Trưởng nhóm. Giữ `TEAM.md` và quản lý repo, chạy `tools/ghep.py` cho Phase 1 và Phase 2, push commit `Phase 1`, nộp form Phase 1; kiểm chéo khúc của Bách (frame 4–9).
+- **Bằng chứng:** `nop_bai/p1/goc/1.json`, `nop_bai/p2/goc/1.json`, các dòng đã ghi trong `QUYET_DINH.md` / `KIEM_CHEO.md` / `SO_ID.csv`.
