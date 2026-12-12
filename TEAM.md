@@ -13,9 +13,9 @@ Số thứ tự (`STT`) trong bảng này phải khớp với tên tệp cá nh�
 | STT | Họ tên | MSSV | Email | Khúc (frame) | Vai trò |
 | --: | ------ | ---- | ----- | ------------ | ------- |
 |   1 | Ngọ Đức Trinh | 2A202603088 | ... | 0–4          | Trưởng nhóm |
-|   2 | Giang Nguyễn Xuân Bách | 2A202603105 | ... | 4–9          | Giữ guideline |
-|   3 | Nguyễn Mạnh Đức | 2A202603153 | ... | 9–15         | Giữ sổ ID |
-|   4 | Đặng Hoàng Gia | 2A202603065 | ... | 15–24        | QC (kiêm viết báo cáo & kiểm hướng/kích thước) |
+|   2 | Giang Nguyễn Xuân Bách | 2A202603105 | gnxuanbach@gmail.com | 4–9          | Giữ guideline |
+|   3 | Nguyễn Mạnh Đức | 2A202603153 | nguyenmanhduc17111@gmail.com | 9–15         | Giữ sổ ID |
+|   4 | Đặng Hoàng Gia | 2A202603065 | danggia2412@gmail.com | 15–24        | QC (kiêm viết báo cáo & kiểm hướng/kích thước) |
 
 *(Nếu nhóm 5 hoặc 6 người, thêm dòng 5, 6 và cập nhật cột `Khúc (frame)` đúng theo bảng chia khúc trong `PHOI_HOP.md`.)*
 
