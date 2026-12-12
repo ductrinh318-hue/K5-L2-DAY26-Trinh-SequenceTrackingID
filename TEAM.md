@@ -2,9 +2,9 @@
 
 ## Thông tin nhóm
 
-- Tên nhóm:
-- Lớp / Level:
-- Repo nhóm: `K5-<Level>-DAY26-<TenNhom>-SequenceTrackingID`
+- Tên nhóm: Trinh
+- Lớp / Level: L2
+- Repo nhóm: `K5-L2-DAY26-Trinh-SequenceTrackingID` (https://github.com/ductrinh318-hue/K5-L2-DAY26-Trinh-SequenceTrackingID)
 
 ## Thành viên
 
@@ -12,10 +12,10 @@ Số thứ tự (`STT`) trong bảng này phải khớp với tên tệp cá nh�
 
 | STT | Họ tên | MSSV | Email | Khúc (frame) | Vai trò |
 | --: | ------ | ---- | ----- | ------------ | ------- |
-|   1 | ...    | ...  | ...   | 0–4          | Trưởng nhóm |
-|   2 | ...    | ...  | ...   | 4–9          | Giữ guideline |
-|   3 | ...    | ...  | ...   | 9–15         | Giữ sổ ID |
-|   4 | ...    | ...  | ...   | 15–24        | QC (kiêm viết báo cáo & kiểm hướng/kích thước nếu nhóm 4) |
+|   1 | Ngọ Đức Trinh | 2A202603088 | ... | 0–4          | Trưởng nhóm |
+|   2 | Giang Nguyễn Xuân Bách | 2A202603105 | ... | 4–9          | Giữ guideline |
+|   3 | Nguyễn Mạnh Đức | 2A202603153 | ... | 9–15         | Giữ sổ ID |
+|   4 | Đặng Hoàng Gia | 2A202603065 | ... | 15–24        | QC (kiêm viết báo cáo & kiểm hướng/kích thước) |
 
 *(Nếu nhóm 5 hoặc 6 người, thêm dòng 5, 6 và cập nhật cột `Khúc (frame)` đúng theo bảng chia khúc trong `PHOI_HOP.md`.)*
 
