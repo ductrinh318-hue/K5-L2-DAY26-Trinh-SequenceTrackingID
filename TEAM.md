@@ -34,3 +34,9 @@ Ví dụ: `report/team/2A202603088_NgoDucTrinh.md`.
 - **STT & khúc phụ trách:** STT 1, khúc frame 0–4.
 - **Vai trò & phần việc cụ thể:** Trưởng nhóm. Giữ `TEAM.md` và quản lý repo, chạy `tools/ghep.py` cho Phase 1 và Phase 2, push commit `Phase 1`, nộp form Phase 1; kiểm chéo khúc của Bách (frame 4–9).
 - **Bằng chứng:** `nop_bai/p1/goc/1.json`, `nop_bai/p2/goc/1.json`, các dòng đã ghi trong `QUYET_DINH.md` / `KIEM_CHEO.md` / `SO_ID.csv`.
+
+### Đặng Hoàng Gia - 2A202603065
+
+- **STT & khúc phụ trách:** STT 4, khúc frame 15–24.
+- **Vai trò & phần việc cụ thể:** QC, kiêm viết báo cáo nhóm và kiểm hướng/kích thước. Giữ `KIEM_CHEO.md`, rà lệch kích thước và hướng trong `khac_biet_p1.csv` và `khac_biet_p2.csv`, viết `report/team/group_report.md`; kiểm chéo khúc của Trinh (frame 0–4).
+- **Bằng chứng:** `nop_bai/p1/goc/4.json`, `nop_bai/p2/goc/4.json`, các dòng đã ghi trong `QUYET_DINH.md` / `KIEM_CHEO.md` / `SO_ID.csv`.
