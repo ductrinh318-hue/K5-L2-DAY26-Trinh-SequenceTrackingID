@@ -25,6 +25,7 @@ Mỗi thành viên đồng thời tạo một báo cáo riêng trong `report/tea
 
 ```text
 report/team/2A202603088_NgoDucTrinh.md
+report/team/2A202603105_GiangNguyenXuanBach.md
 report/team/2A202603153_NguyenManhDuc.md
 ```
 
@@ -35,6 +36,12 @@ Ví dụ: `report/team/2A202603088_NgoDucTrinh.md`.
 - **STT & khúc phụ trách:** STT 1, khúc frame 0–4.
 - **Vai trò & phần việc cụ thể:** Trưởng nhóm. Giữ `TEAM.md` và quản lý repo, chạy `tools/ghep.py` cho Phase 1 và Phase 2, push commit `Phase 1`, nộp form Phase 1; kiểm chéo khúc của Bách (frame 4–9).
 - **Bằng chứng:** `nop_bai/p1/goc/1.json`, `nop_bai/p2/goc/1.json`, các dòng đã ghi trong `QUYET_DINH.md` / `KIEM_CHEO.md` / `SO_ID.csv`.
+
+### Giang Nguyễn Xuân Bách - 2A202603105
+
+- **STT & khúc phụ trách:** STT 2, khúc frame 4–9 (gối frame 4 với Trinh, frame 9 với Đức).
+- **Vai trò & phần việc cụ thể:** Giữ guideline. Ghi `QUYET_DINH.md` từ buổi hiệu chỉnh frame 0 và 12 đến hết bài; chốt ca khó khi nhóm bất đồng; gán cuboid Phase 1 và gộp Track, gán `gid` Phase 2 cho khúc 4–9; kiểm chéo khúc của Đức (frame 9–15).
+- **Bằng chứng:** `nop_bai/p1/goc/2.json`, `nop_bai/p2/goc/2.json`, `report/team/2A202603105_GiangNguyenXuanBach.md`, `QUYET_DINH.md`.
 
 ### Nguyễn Mạnh Đức - 2A202603153
 
