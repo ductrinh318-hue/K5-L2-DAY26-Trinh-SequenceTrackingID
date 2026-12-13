@@ -27,6 +27,7 @@ Mỗi thành viên đồng thời tạo một báo cáo riêng trong `report/tea
 report/team/2A202603088_NgoDucTrinh.md
 report/team/2A202603105_GiangNguyenXuanBach.md
 report/team/2A202603153_NguyenManhDuc.md
+report/team/2A202603065_DangHoangGia.md
 ```
 
 Ví dụ: `report/team/2A202603088_NgoDucTrinh.md`.
