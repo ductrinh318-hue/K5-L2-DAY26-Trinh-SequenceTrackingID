@@ -28,7 +28,7 @@
   - Đặt Outside cho 2 xe/người rời vùng gán ở frame 13 và Cyclist ở frame 14.
   - Thống nhất kích thước theo Track (11/12 Track giữ nguyên kích thước qua các frame).
   - Thêm keyframe ở frame 12–14 vì khối nội suy giữa frame 13 và 15 bị nâng lơ lửng (do mặt đường frame 15 cao hơn); số khối lệch > 0,15 m so với vị trí Phase 1 giảm từ 25 xuống 16.
-  - Điền `gid` theo `SO_ID.csv`: ...
+  - Điền `gid` theo `SO_ID.csv`: nhận `gid` 1, 5–15 của Trinh qua khúc của Bách tại frame 9 (khớp 12/12 vật với bảng Bách gửi). Người đi bộ ở y ≈ −9 có trong khúc của Bách ở frame 5–7, bị che LiDAR ở frame 8–9 nên không có khối, rồi hiện lại từ frame 10 trong khúc của mình; theo guideline (bị che rồi hiện lại thì giữ nguyên một `gid`) mình dùng chung số mới 16 cho cả đoạn frame 5–15. Khúc 9–15 không phát sinh vật mới nào khác. Đã gửi bảng `gid` cho Bách và Gia để thống nhất ở frame gối.
 
 ## 4. Bằng chứng
 
@@ -56,7 +56,7 @@
 
 **Ca khó nhất**
 
-Vùng người đi bộ quanh x = 15–17, y = −5 ở frame 13–15: khó phân biệt người bị che khuất hay đã ra khỏi vùng gán, trong khi Gia vẫn gán nhóm người này ở frame 15. Cùng lúc, mặt đường ở frame 15 cao hơn các frame trước nên khối nội suy giữa frame 13 và 15 bị nâng lên.
+Người đi bộ ở y ≈ −9 (`gid` 16): có mặt ở frame 5–7 trong khúc của Bách, bị che LiDAR ở frame 8–9 nên không gán được khối, rồi hiện lại từ frame 10 trong khúc của mình. Khó ở chỗ phải xác định đây là cùng một người chứ không phải người mới; mình đối chiếu vị trí và hướng đi trước và sau đoạn bị che để giữ chung một `gid` theo guideline. Ngoài ra, mặt đường ở frame 15 cao hơn các frame trước nên khối nội suy giữa frame 13 và 15 bị nâng lên, phải đặt thêm keyframe để hạ khối xuống.
 
 **Lần sau sẽ làm khác**
 

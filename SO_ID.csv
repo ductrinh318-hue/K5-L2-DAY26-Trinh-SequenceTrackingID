@@ -14,3 +14,4 @@ gid,lop,mo_ta,frame_dau,frame_cuoi,nguoi_cap
 13,Car,frame 0 x=29.6;y=6.4,0,4,1
 14,Van,frame 0 x=40.8;y=3.5,0,4,1
 15,Cyclist,frame 0 x=29.6;y=4.2,0,4,1
+16,Pedestrian,frame 5 x=21.0;y=-9.2 (bi che LiDAR frame 8-9),5,15,3
